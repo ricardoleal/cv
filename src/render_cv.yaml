@@ -5,7 +5,10 @@ cv:
   location: Europe/Porto
   email: cv@ricardoleal.me
   phone:
-  website: https://www.ricardoleal.me
+  custom_connections:
+    - placeholder: ricardoleal.me
+      url: https://www.ricardoleal.me
+      fontawesome_icon: globe
   social_networks:
     - network: LinkedIn
       username: lealricardo
