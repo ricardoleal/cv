@@ -2,9 +2,10 @@
 cv:
   name: Ricardo Leal
   headline: Site Reliability Engineer
-  location: Europe/Lisbon
+  location: Europe/Porto
   email: cv@ricardoleal.me
   phone:
+  website: https://www.ricardoleal.me
   social_networks:
     - network: LinkedIn
       username: lealricardo
