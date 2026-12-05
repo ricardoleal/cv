@@ -32,20 +32,18 @@ cv:
           - Degree in Computer and Networks Security
     experience:
       - company: Siemens
-        position: Lead Platform Engineer
+        position: Lead Platform Engineer — Hacon Hosting and Operations
         location: Aveiro, Portugal · Remote
         start_date: 2026-09
         end_date: present
         highlights:
-          - "Project: Hacon Hosting and Operations"
           - "Infrastructure as Code (IaC) and PaaS (Platform as a Service)"
       - company: Siemens
-        position: Lead DevOps Engineer
+        position: Lead DevOps Engineer — Hafas Analytics
         location: Aveiro, Portugal · Remote
         start_date: 2023-08
         end_date: 2026-09
         highlights:
-          - "Project: Hafas Analytics – A Siemens – Hacon team"
           - Led the migration from Click-ops to Git-ops, reducing deployment time by 60%
           - Developed and maintained infrastructure as code, keeping it DRY (Don't Repeat Yourself) as much as possible
           - Migrating platforms for Machine Learning and Data transformation to Kubernetes
