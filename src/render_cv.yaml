@@ -206,7 +206,7 @@ design:
     date_and_location_width: 4.15cm
     side_space: 0.2cm
     space_between_columns: 0.1cm
-    allow_page_break: true
+    allow_page_break: false
     short_second_row: false
     degree_width: 1.5cm
 locale:

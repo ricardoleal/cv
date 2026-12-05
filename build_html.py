@@ -275,6 +275,10 @@ def main():
       .page {{ box-shadow: none; padding: 0; max-width: none; background: #fff; }}
       .download-bar {{ display: none !important; }}
       .theme-toggle {{ display: none !important; }}
+      /* Keep entries and their section title on a single printed page */
+      .entry {{ break-inside: avoid; page-break-inside: avoid; }}
+      .section-title {{ break-after: avoid; page-break-after: avoid; }}
+      .highlights li {{ break-inside: avoid; page-break-inside: avoid; }}
     }}
 
     /* Theme toggle - pill with icon swap */
