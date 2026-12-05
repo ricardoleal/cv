@@ -123,10 +123,8 @@ cv:
         details: AWS, Terraform, Terragrunt, Kubernetes (EKS), GitLab, Ansible, ArgoCD, Atlantis, Airflow, Grafana Cloud
       - label: Observability
         details: Prometheus, Grafana
-      - label: Secrets Management
-        details: Vault
-      - label: Service Mesh
-        details: Consul
+      - label: Secrets & Service Mesh
+        details: Vault, Consul
       - label: Scripting
         details: Bash, PowerShell, Python
       - label: Systems
