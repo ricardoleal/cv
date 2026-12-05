@@ -122,13 +122,17 @@ cv:
       - label: Infrastructure
         details: AWS, Terraform, Terragrunt, Kubernetes (EKS), GitLab, Ansible, ArgoCD, Atlantis, Airflow, Grafana Cloud
       - label: Observability
-        details: Prometheus, Grafana, Vault, Consul
+        details: Prometheus, Grafana
+      - label: Secrets Management
+        details: Vault
+      - label: Service Mesh
+        details: Consul
       - label: Scripting
         details: Bash, PowerShell, Python
       - label: Systems
         details: Linux, Windows Server, Active Directory, VMware, RHEV/Ovirt
       - label: Databases
-        details: MongoDB Atlas, SQL Server
+        details: PostgreSQL, MongoDB Atlas, SQL Server
       - label: Networking
         details: Core Switch, Firewall, IPsec
       - label: Languages
